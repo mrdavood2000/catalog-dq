@@ -101,6 +101,7 @@ psql "$PG" -f demo.sql                             # one minute, once the table 
 - **No real nights.** "Healthy" means a table that did not change. Real nights bring new rows, and probably more false alarms than the 2.5 % seen here (5 of 200 looks).
 - **One draw of 200 looks.** In a simulation of other draws, the 99 in 100 for years emptied at 1 % lies between 85 and 100.
 - **One table, two number columns, one machine, the default sample.** The second column, the length of a film in minutes, is 62 % empty from the start and hides emptied cells better: there 1 % was seen 84 times in 100, and 5 % always. Measure again before you quote a threshold for your own table.
+- One more statistic, how far the values follow the order of the rows, does move when 20 % of the rows are swapped. The tool stores it but raises no alarm on it.
 - All times were taken with the table already in memory.
 - Statistics on several columns together (`CREATE STATISTICS`) were not tried.
 
