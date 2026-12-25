@@ -1,0 +1,29 @@
+col,kind,size,changed,empty_moved,jump,range,seen
+minutes,emptied,1e-05,127,1.0020020316137135e-05,0.0,False,False
+minutes,emptied,0.0001,1262,9.956902077967733e-05,0.0,False,False
+minutes,emptied,0.001,12603,0.0009943489452349796,0.0,False,True
+minutes,emptied,0.003,38014,0.002999220884246978,0.0,False,True
+minutes,emptied,0.01,126849,0.010008106748720325,0.0,False,True
+minutes,emptied,0.05,632314,0.04988818209611723,0.0,False,True
+minutes,emptied,0.2,2535190,0.2000209079164077,0.0,True,True
+minutes,impossible,1e-05,127,0.0,1.0020020316182924e-05,True,True
+minutes,impossible,0.0001,1262,0.0,9.956902077970749e-05,True,True
+minutes,impossible,0.001,12603,0.0,0.0009943489452350662,True,True
+minutes,impossible,0.003,38014,0.0,0.0029992208842470683,True,True
+minutes,impossible,0.01,126849,0.0,0.010008106748720377,True,True
+minutes,impossible,0.05,632314,0.0,0.04988818209611724,True,True
+minutes,impossible,0.2,2535190,0.0,0.20002090791640778,True,True
+minutes,one value,1e-05,124,0.0,9.783326922887386e-06,False,False
+minutes,one value,0.0001,1247,0.0,9.83855538132291e-05,False,False
+minutes,one value,0.001,12386,0.0,0.0009772281231200134,False,True
+minutes,one value,0.003,37396,0.0,0.0029504620452281633,False,True
+minutes,one value,0.01,124874,0.0,0.009852283598134066,False,True
+minutes,one value,0.05,622020,0.0,0.04907600816592207,False,True
+minutes,one value,0.2,2494351,0.0,0.19679880075347395,True,True
+minutes,swapped,1e-05,125,0.0,0.0,False,False
+minutes,swapped,0.0001,1228,0.0,0.0,False,False
+minutes,swapped,0.001,12227,0.0,0.0,False,False
+minutes,swapped,0.003,36852,0.0,0.0,False,False
+minutes,swapped,0.01,123029,0.0,0.0,False,False
+minutes,swapped,0.05,612668,0.0,0.0,False,False
+minutes,swapped,0.2,2456159,0.0,0.0,False,False

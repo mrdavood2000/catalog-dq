@@ -1,0 +1,29 @@
+col,kind,size,changed,empty_moved,jump,range,seen
+year,emptied,1e-05,128,1.009891811395991e-05,0.0,False,False
+year,emptied,0.0001,1282,0.0001011469767350226,0.0,False,False
+year,emptied,0.001,12647,0.0009978204483367392,0.0,False,True
+year,emptied,0.003,37907,0.0029907788198862,0.0,False,True
+year,emptied,0.01,127044,0.010023491819284594,0.0,False,True
+year,emptied,0.05,633183,0.04995674428237522,0.0,False,True
+year,emptied,0.2,2532170,0.19978263656715683,0.0,False,True
+year,impossible,1e-05,128,0.0,1.0098918113948144e-05,True,True
+year,impossible,0.0001,1282,0.0,0.00010114697673501188,True,True
+year,impossible,0.001,12647,0.0,0.0009978204483367357,True,True
+year,impossible,0.003,37907,0.0,0.00299077881988619,True,True
+year,impossible,0.01,127044,0.0,0.010023491819284594,True,True
+year,impossible,0.05,633183,0.0,0.04995674428237522,True,True
+year,impossible,0.2,2532170,0.0,0.1997826365671568,True,True
+year,one value,1e-05,128,0.0,1.0098918113947766e-05,False,False
+year,one value,0.0001,1267,0.0,9.996350976853273e-05,False,False
+year,one value,0.001,12526,0.0,0.0009882738148071432,False,True
+year,one value,0.003,37537,0.0,0.0029615866347130586,False,True
+year,one value,0.01,125735,0.0,0.009920214602009921,False,True
+year,one value,0.05,626879,0.0,0.04945937256526327,False,True
+year,one value,0.2,2507179,0.0,0.1978109017032062,False,True
+year,swapped,1e-05,125,0.0,0.0,False,False
+year,swapped,0.0001,1249,0.0,0.0,False,False
+year,swapped,0.001,12320,0.0,0.0,False,False
+year,swapped,0.003,36866,0.0,0.0,False,False
+year,swapped,0.01,123530,0.0,0.0,False,False
+year,swapped,0.05,616078,0.0,0.0,False,False
+year,swapped,0.2,2463677,0.0,0.0,False,False

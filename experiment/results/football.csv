@@ -1,0 +1,189 @@
+what,version,col,old,new,cells,looks,seen
+healthy table,,day,,,0,200,1
+healthy table,,home,,,0,200,1
+healthy table,,away,,,0,200,0
+healthy table,,home_score,,,0,200,0
+healthy table,,away_score,,,0,200,2
+healthy table,,cup,,,0,200,4
+healthy table,,city,,,0,200,0
+healthy table,,country,,,0,200,0
+healthy table,,neutral,,,0,200,0
+healthy table,,any,,,0,200,8
+all errors at once,,day,,,195,200,0
+all errors at once,,home,,,2,200,1
+all errors at once,,away,,,5,200,0
+all errors at once,,home_score,,,49,200,0
+all errors at once,,away_score,,,57,200,6
+all errors at once,,cup,,,0,200,3
+all errors at once,,city,,,82,200,0
+all errors at once,,country,,,70,200,2
+all errors at once,,neutral,,,0,200,0
+all errors at once,,any,,,460,200,11
+all errors and the neutral flag,,day,,,195,200,0
+all errors and the neutral flag,,home,,,2,200,0
+all errors and the neutral flag,,away,,,5,200,0
+all errors and the neutral flag,,home_score,,,49,200,0
+all errors and the neutral flag,,away_score,,,57,200,6
+all errors and the neutral flag,,cup,,,0,200,4
+all errors and the neutral flag,,city,,,82,200,0
+all errors and the neutral flag,,country,,,70,200,0
+all errors and the neutral flag,,neutral,,,193,200,18
+all errors and the neutral flag,,any,,,653,200,27
+errors of one version,04314b7,any,,,1,20,0
+errors of one version,0813143,any,,,5,20,0
+errors of one version,0900f86,any,,,2,20,3
+errors of one version,0bd02d8,any,,,2,20,0
+errors of one version,0cfbb0c,any,,,2,20,1
+errors of one version,1149ecc,any,,,2,20,0
+errors of one version,17ad30f,any,,,1,20,0
+errors of one version,1f1a7dc,any,,,5,20,0
+errors of one version,26a5d68,any,,,1,20,1
+errors of one version,2ec701d,any,,,3,20,0
+errors of one version,3ab0cd1,any,,,6,20,0
+errors of one version,3ab778e,any,,,1,20,0
+errors of one version,41450de,any,,,6,20,0
+errors of one version,420da3e,any,,,1,20,0
+errors of one version,4974417,any,,,6,20,0
+errors of one version,51bad80,any,,,1,20,1
+errors of one version,53ef121,any,,,1,20,1
+errors of one version,54894f0,any,,,53,20,0
+errors of one version,5cad692,any,,,1,20,1
+errors of one version,66c4ce2,any,,,2,20,0
+errors of one version,6862996,any,,,3,20,0
+errors of one version,7137b7f,any,,,27,20,0
+errors of one version,730120c,any,,,1,20,1
+errors of one version,7d77592,any,,,5,20,2
+errors of one version,7daeeeb,any,,,20,20,0
+errors of one version,80f408d,any,,,1,20,1
+errors of one version,8b3007e,any,,,1,20,0
+errors of one version,8b32a2f,any,,,1,20,2
+errors of one version,8b4fa35,any,,,2,20,0
+errors of one version,8f2a127,any,,,2,20,2
+errors of one version,98a88e4,any,,,1,20,0
+errors of one version,98d45ff,any,,,1,20,1
+errors of one version,9e51310,any,,,79,20,2
+errors of one version,a7a8258,any,,,2,20,0
+errors of one version,ad52a62,any,,,2,20,1
+errors of one version,adecf81,any,,,2,20,0
+errors of one version,b0948cb,any,,,47,20,0
+errors of one version,b7a3a8e,any,,,1,20,0
+errors of one version,bc424a8,any,,,3,20,1
+errors of one version,be3be82,any,,,12,20,1
+errors of one version,c0760b2,any,,,6,20,0
+errors of one version,c37c6ea,any,,,2,20,0
+errors of one version,c636851,any,,,32,20,1
+errors of one version,ca84241,any,,,44,20,1
+errors of one version,cd1da03,any,,,25,20,2
+errors of one version,d4cb761,any,,,6,20,0
+errors of one version,d755828,any,,,6,20,1
+errors of one version,e05572d,any,,,3,20,0
+errors of one version,e1e23f9,any,,,8,20,1
+errors of one version,e2d2654,any,,,1,20,0
+errors of one version,e38d162,any,,,7,20,1
+errors of one version,e3a0b81,any,,,1,20,0
+errors of one version,e5e11da,any,,,1,20,1
+errors of one version,efb7997,any,,,1,20,2
+errors of one version,f2bd974,any,,,1,20,2
+errors of one version,ff2a795,any,,,1,20,3
+harmless,094c77e,city,Guatemala,Guatemala City,177,20,0
+harmless,094c77e,city,Ismaila,Ismailia,24,20,0
+harmless,094c77e,city,Ramat-Gan,Ramat Gan,127,20,0
+harmless,094c77e,city,St. Helier,St Helier,24,20,0
+harmless,094c77e,city,St. Sampson,Saint Sampson,30,20,0
+harmless,094c77e,city,Zanzibar,Zanzibar City,33,20,0
+harmless,0bd02d8,country,British Guyana,British Guiana,28,20,0
+harmless,0bd02d8,country,French Polynesia,Tahiti,73,20,0
+harmless,0bd02d8,country,Netherlands Antilles,Curaçao,71,20,0
+harmless,0bd02d8,country,Netherlands Guyana,Dutch Guyana,29,20,0
+harmless,0bd02d8,country,Suriname,Dutch Guyana,50,20,0
+harmless,0e2ad1c,country,Yugoslavia,FR Yugoslavia,23,20,1
+relabelled,1684b64,cup,Friendly,Soccer Ashes,21,20,0
+harmless,171aa12,cup,International Cup,Central European International Cup,126,20,1
+relabelled,17ad30f,cup,FIFA World Cup qualification,Oceania Nations Cup,27,20,1
+relabelled,185b6ea,cup,FIFA World Cup qualification,CONCACAF Championship,87,20,1
+relabelled,185b6ea,cup,FIFA World Cup qualification,CONCACAF Championship qualification,120,20,1
+harmless,1b49e17,city,Addis Abeba,Addis Ababa,203,20,16
+harmless,1b49e17,city,Chişinău,Chișinău,53,20,0
+harmless,1b49e17,city,Kyïv,Kyiv,91,20,0
+harmless,1b49e17,city,P'yongyang,Pyongyang,37,20,0
+harmless,1b49e17,city,Rangoon,Yangon,72,20,0
+harmless,1b49e17,city,Rhodos,Rhodes,21,20,0
+harmless,1b49e17,city,St. Petersburg,Saint Petersburg,22,20,0
+harmless,1b49e17,city,Suhkumi,Sukhumi,22,20,0
+harmless,1b49e17,city,Ta'if,Taif,22,20,0
+harmless,1b49e17,city,Teheran,Tehran,229,20,20
+harmless,1d3de6d,away,U.S. Virgin Islands,United States Virgin Islands,27,20,0
+relabelled,41450de,cup,AFF Championship,AFF Championship qualification,54,20,1
+relabelled,41450de,cup,Friendly,Muratti Vase,20,20,0
+harmless,5f665f7,city,Izmir,İzmir,37,20,0
+relabelled,6435738,cup,COSAFA Cup,COSAFA Cup qualification,26,20,0
+relabelled,7137b7f,cup,Friendly,Palestine Cup,53,20,1
+harmless,7137b7f,cup,UAFA Cup,Arab Cup,97,20,1
+harmless,7d77592,city,Berne,Bern,90,20,0
+harmless,7d77592,cup,Africa Cup of Nations qualification,African Cup of Nations qualification,60,20,0
+relabelled,7daeeeb,cup,Friendly,Melanesia Cup,34,20,0
+relabelled,7daeeeb,cup,Oceania Nations Cup qualification,Melanesia Cup,30,20,0
+harmless,801ab7f,city,Cracow,Kraków,22,20,0
+harmless,8a846d6,away,U.S. Virgin Islands,United States Virgin Islands,33,20,0
+harmless,8a846d6,home,U.S. Virgin Islands,United States Virgin Islands,23,20,0
+harmless,8b32a2f,cup,CONCACAF Nations League qualifying,CONCACAF Nations League qualification,62,20,0
+harmless,8ec9754,city,Washington,"Washington, D.C.",62,20,0
+harmless,9e51310,city,Frankfurt am Main,Frankfurt,43,20,0
+harmless,9e51310,city,Marrakech,Marrakesh,75,20,0
+harmless,a03e3eb,country,Republic of Ireland,Ireland,53,20,0
+harmless,a095f95,away,East Timor,Timor-Leste,36,20,1
+harmless,a2e4d34,city,Ai Ain,Al Ain,22,20,0
+relabelled,b7a3a8e,cup,Friendly,LG Cup,48,20,1
+harmless,b7a3a8e,cup,Indonesia Tournament,Jakarta Anniversary Tournament,64,20,0
+harmless,c0760b2,country,Eswatini,Swaziland,109,20,0
+harmless,c91cb12,away,China PR,China,300,20,18
+harmless,c91cb12,country,China PR,China,356,20,20
+harmless,c91cb12,home,China PR,China,389,20,20
+harmless,ca84241,away,Wallis Islands and Futuna,Wallis and Futuna,21,20,0
+harmless,d38beba,cup,British Championship,British Home Championship,503,20,20
+harmless,d4cb761,cup,South Pacific Games,Pacific Games,29,20,0
+harmless,d755828,away,Bosnia-Herzegovina,Bosnia and Herzegovina,104,20,0
+harmless,d755828,away,Congo DR,DR Congo,247,20,0
+harmless,d755828,away,French Guyana,French Guiana,79,20,0
+harmless,d755828,away,Guersney,Guernsey,26,20,0
+harmless,d755828,away,Ireland,Republic of Ireland,244,20,0
+harmless,d755828,away,Korea DPR,North Korea,174,20,0
+harmless,d755828,away,Korea Republic,South Korea,337,20,20
+harmless,d755828,away,Macedonia,North Macedonia,101,20,0
+harmless,d755828,away,St. Kitts and Nevis,Saint Kitts and Nevis,58,20,0
+harmless,d755828,away,St. Lucia,Saint Lucia,87,20,0
+harmless,d755828,away,St. Vincent and the Grenadines,Saint Vincent and the Grenadines,56,20,0
+harmless,d755828,away,Swaziland,Eswatini,105,20,0
+harmless,d755828,away,USA,United States,247,20,0
+harmless,d755828,country,Bosnia-Herzegovina,Bosnia and Herzegovina,77,20,0
+harmless,d755828,country,Congo DR,DR Congo,55,20,0
+harmless,d755828,country,French Guyana,French Guiana,53,20,0
+harmless,d755828,country,Guersney,Guernsey,30,20,0
+harmless,d755828,country,Ireland,Republic of Ireland,249,20,20
+harmless,d755828,country,Korea DPR,North Korea,43,20,0
+harmless,d755828,country,Korea Republic,South Korea,389,20,20
+harmless,d755828,country,Macedonia,North Macedonia,100,20,0
+harmless,d755828,country,St. Kitts and Nevis,Saint Kitts and Nevis,93,20,0
+harmless,d755828,country,St. Lucia,Saint Lucia,69,20,0
+harmless,d755828,country,St. Vincent and the Grenadines,Saint Vincent and the Grenadines,40,20,0
+harmless,d755828,country,USA,United States,1076,20,20
+harmless,d755828,home,Bosnia-Herzegovina,Bosnia and Herzegovina,95,20,0
+harmless,d755828,home,Congo DR,DR Congo,174,20,0
+harmless,d755828,home,French Guyana,French Guiana,62,20,0
+harmless,d755828,home,Guersney,Guernsey,24,20,0
+harmless,d755828,home,Ireland,Republic of Ireland,294,20,19
+harmless,d755828,home,Korea DPR,North Korea,110,20,0
+harmless,d755828,home,Korea Republic,South Korea,404,20,20
+harmless,d755828,home,Macedonia,North Macedonia,109,20,0
+harmless,d755828,home,St. Kitts and Nevis,Saint Kitts and Nevis,81,20,0
+harmless,d755828,home,St. Lucia,Saint Lucia,69,20,0
+harmless,d755828,home,St. Vincent and the Grenadines,Saint Vincent and the Grenadines,37,20,0
+harmless,d755828,home,Swaziland,Eswatini,101,20,0
+harmless,d755828,home,USA,United States,382,20,20
+harmless,d89ac36,away,Chinese Taipei,Taiwan,122,20,0
+harmless,d89ac36,country,Chinese Taipei,Taiwan,47,20,0
+harmless,e1e23f9,away,Burma,Myanmar,118,20,0
+harmless,e1e23f9,country,Burma,Myanmar,56,20,0
+harmless,e1e23f9,home,Burma,Myanmar,206,20,0
+harmless,f2bd974,cup,ConIFA European Football Cup,CONIFA European Football Cup,29,20,0
+harmless,f2bd974,cup,ConIFA World Football Cup,CONIFA World Football Cup,101,20,0

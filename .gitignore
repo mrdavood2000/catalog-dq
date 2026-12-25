@@ -1,0 +1,8 @@
+*.tsv.gz
+*.part
+/results.csv
+__pycache__/
+international_results/
+tv_*.json
+experiment/results/*_fa.png
+.venv/

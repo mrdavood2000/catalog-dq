@@ -1,0 +1,84 @@
+col,old,new,kind
+country,Sweden,Finland,E country
+country,Vanuatu,New Caledonia,E country
+country,China,Philippines,E country
+country,Oman,Qatar,E country
+country,Ivory Coast,France,E country
+country,Algeria,France,E country
+country,Sweden,Åland Islands,E country
+country,Angola,Portugal,E country
+country,Argentina,Spain,E country
+country,Cape Verde,France,E country
+country,Aruba,Curaçao,E country
+country,Belarus,France,E country
+country,Equatorial Guinea,France,E country
+country,Egypt,United States,E country
+country,Cuba,Cayman Islands,E country
+country,Netherlands,Mexico,E country
+country,Malawi,Mali,E country
+country,Laos,Spain,E country
+country,Lautoka,Fiji,E country
+country,Guinea,France,E country
+country,Iceland,Luxembourg,E country
+country,Egypt,Ukraine,E country
+country,Saint Martin,Anguilla,E country
+country,New Zealand,Australia,E country
+country,Trinidad and Tobago,Spain,E country
+country,Switzerland,Eswatini,E country
+country,Switzerland,Italy,E country
+team,Burma,Malaysia,E team
+team,Trinidad and Guatemala,Trinidad and Tobago,E team
+team,Uruguay,Argentina,E team
+team,Burma,Thailand,E team
+team,Guatemala,Nicaragua,E team
+team,Malabo,Malawi,E team
+team,Madagascar,Mozambique,E team
+team,Yemen,Papua New Guinea,E team
+city,Cracow,Kraków,N city spelling/name
+city,Barysaw,Borisov,N city spelling/name
+city,Moruleng-Saulspoort,Saulspoort,N city spelling/name
+city,Moruleng,Saulspoort,N city spelling/name
+city,Nur-Sultan,Astana,N city spelling/name
+city,Trivandrum,Thiruvananthapuram,N city spelling/name
+city,Bangalore,Bengaluru,N city spelling/name
+city,Fès,Fez,N city spelling/name
+city,St. Croix Island,Saint Croix,N city spelling/name
+city,Achna,Dasaki Achnas,N city spelling/name
+city,al-Ahsa,Al Hofuf,N city spelling/name
+city,Al-Hasa,Al Hofuf,N city spelling/name
+city,Kolkota,Calcutta,N city spelling/name
+city,Cluj-Napoca,Cluj,N city spelling/name
+city,Calicut,Kozhikode,N city spelling/name
+city,Lourenço Marques,Maputo,N city spelling/name
+city,Le Touquet-Paris-Plage,Le Touquet,N city spelling/name
+city,Jerez,Jerez de la Frontera,N city spelling/name
+city,Hrodna,Grodno,N city spelling/name
+city,Cebu,Cebu City,N city spelling/name
+city,Clairfontaine,Clairefontaine-en-Yvelines,N city spelling/name
+city,So Kon Po,Hong Kong,N city spelling/name
+city,Santiago,Santiago de los Caballeros,N city spelling/name
+city,Sandy City,Sandy,N city spelling/name
+city,Radès,Tunis,N city spelling/name
+city,Pirae,Papeete,N city spelling/name
+city,Gibraltar,Europa Point,N city spelling/name
+city,Xuçand,Khujand,N city spelling/name
+tournament,British Championship,British Home Championship,N tournament name
+tournament,International Cup,Central European International Cup,N tournament name
+tournament,ConIFA World Football Cup,CONIFA World Football Cup,N tournament name
+tournament,UAFA Cup,Arab Cup,N tournament name
+tournament,CONCACAF Nations League qualifying,CONCACAF Nations League qualification,N tournament name
+tournament,African Nations Championship qualifying,African Nations Championship qualification,N tournament name
+tournament,Indonesia Tournament,Jakarta Anniversary Tournament,N tournament name
+tournament,Africa Cup of Nations qualification,African Cup of Nations qualification,N tournament name
+tournament,African Cup of Nations qualification,Africa Cup of Nations qualification,N tournament name
+tournament,ConIFA European Football Cup,CONIFA European Football Cup,N tournament name
+tournament,South Pacific Games,Pacific Games,N tournament name
+tournament,Inter Games Football Tournament,Inter Games,N tournament name
+tournament,AFC Challenge Cup,AFC Solidarity Cup,N tournament name
+tournament,UAFA Cup qualification,Arab Cup qualification,N tournament name
+tournament,Tri Nation Tounament,Tri Nation Tournament,N tournament name
+tournament,FIFA Arab Cup qualification,Arab Cup qualification,N tournament name
+tournament,NAFU Championship,NAFC Championship,N tournament name
+tournament,Tri Nation Tournament,Tri-Nation Series,N tournament name
+tournament,Nazruz Cup,Navruz Cup,N tournament name
+city,Congo DR,DR Congo,N city spelling/name

@@ -1,0 +1,211 @@
+rows,what,repeat,seconds
+100000,read the notes,0,0.00206
+100000,refresh and read,0,0.02605
+100000,full count,0,0.02127
+100000,"full count, one worker",0,0.02164
+100000,read the notes,1,0.00089
+100000,refresh and read,1,0.02547
+100000,full count,1,0.02072
+100000,"full count, one worker",1,0.02195
+100000,read the notes,2,0.00078
+100000,refresh and read,2,0.0312
+100000,full count,2,0.04724
+100000,"full count, one worker",2,0.02651
+100000,read the notes,3,0.00107
+100000,refresh and read,3,0.02683
+100000,full count,3,0.02165
+100000,"full count, one worker",3,0.02195
+100000,read the notes,4,0.00113
+100000,refresh and read,4,0.02646
+100000,full count,4,0.02522
+100000,"full count, one worker",4,0.02614
+100000,read the notes,5,0.00104
+100000,refresh and read,5,0.02868
+100000,full count,5,0.02138
+100000,"full count, one worker",5,0.02143
+100000,read the notes,6,0.00091
+100000,refresh and read,6,0.02685
+100000,full count,6,0.02227
+100000,"full count, one worker",6,0.02224
+100000,read the notes,7,0.00089
+100000,refresh and read,7,0.0271
+100000,full count,7,0.02207
+100000,"full count, one worker",7,0.02182
+100000,read the notes,8,0.00081
+100000,refresh and read,8,0.02662
+100000,full count,8,0.02251
+100000,"full count, one worker",8,0.02199
+100000,read the notes,9,0.00075
+100000,refresh and read,9,0.02589
+100000,full count,9,0.02189
+100000,"full count, one worker",9,0.03228
+1000000,read the notes,0,0.00089
+1000000,refresh and read,0,0.07044
+1000000,full count,0,0.17539
+1000000,"full count, one worker",0,0.17422
+1000000,read the notes,1,0.00106
+1000000,refresh and read,1,0.06998
+1000000,full count,1,0.17809
+1000000,"full count, one worker",1,0.20717
+1000000,read the notes,2,0.00116
+1000000,refresh and read,2,0.07884
+1000000,full count,2,0.18406
+1000000,"full count, one worker",2,0.17955
+1000000,read the notes,3,0.00093
+1000000,refresh and read,3,0.06817
+1000000,full count,3,0.17336
+1000000,"full count, one worker",3,0.17222
+1000000,read the notes,4,0.00109
+1000000,refresh and read,4,0.06636
+1000000,full count,4,0.1734
+1000000,"full count, one worker",4,0.17287
+1000000,read the notes,5,0.00093
+1000000,refresh and read,5,0.06741
+1000000,full count,5,0.17359
+1000000,"full count, one worker",5,0.18366
+1000000,read the notes,6,0.00103
+1000000,refresh and read,6,0.06652
+1000000,full count,6,0.17887
+1000000,"full count, one worker",6,0.1894
+1000000,read the notes,7,0.00108
+1000000,refresh and read,7,0.06675
+1000000,full count,7,0.31084
+1000000,"full count, one worker",7,0.17469
+1000000,read the notes,8,0.00107
+1000000,refresh and read,8,0.09517
+1000000,full count,8,0.17867
+1000000,"full count, one worker",8,0.1905
+1000000,read the notes,9,0.00122
+1000000,refresh and read,9,0.06658
+1000000,full count,9,0.17961
+1000000,"full count, one worker",9,0.19687
+4000000,read the notes,0,0.00116
+4000000,refresh and read,0,0.1467
+4000000,full count,0,0.64043
+4000000,"full count, one worker",0,0.65022
+4000000,read the notes,1,0.00091
+4000000,refresh and read,1,0.14149
+4000000,full count,1,0.6288
+4000000,"full count, one worker",1,0.63592
+4000000,read the notes,2,0.00096
+4000000,refresh and read,2,0.13651
+4000000,full count,2,0.63449
+4000000,"full count, one worker",2,0.63869
+4000000,read the notes,3,0.00087
+4000000,refresh and read,3,0.14263
+4000000,full count,3,0.63378
+4000000,"full count, one worker",3,0.62736
+4000000,read the notes,4,0.00087
+4000000,refresh and read,4,0.13997
+4000000,full count,4,0.75737
+4000000,"full count, one worker",4,0.64092
+4000000,read the notes,5,0.00103
+4000000,refresh and read,5,0.20745
+4000000,full count,5,0.65563
+4000000,"full count, one worker",5,0.64751
+4000000,read the notes,6,0.00096
+4000000,refresh and read,6,0.14212
+4000000,full count,6,0.64622
+4000000,"full count, one worker",6,0.65483
+4000000,read the notes,7,0.00109
+4000000,refresh and read,7,0.14099
+4000000,full count,7,0.64576
+4000000,"full count, one worker",7,0.64162
+4000000,read the notes,8,0.00117
+4000000,refresh and read,8,0.14811
+4000000,full count,8,0.6489
+4000000,"full count, one worker",8,0.63753
+4000000,read the notes,9,0.00089
+4000000,refresh and read,9,0.15244
+4000000,full count,9,0.69815
+4000000,"full count, one worker",9,0.71936
+12674625,read the notes,0,0.00083
+12674625,refresh and read,0,0.13542
+12674625,full count,0,1.99685
+12674625,"full count, one worker",0,2.00386
+12674625,read the notes,1,0.0009
+12674625,refresh and read,1,0.14096
+12674625,full count,1,2.1883
+12674625,"full count, one worker",1,2.66594
+12674625,read the notes,2,0.00108
+12674625,refresh and read,2,0.15753
+12674625,full count,2,2.02914
+12674625,"full count, one worker",2,2.03361
+12674625,read the notes,3,0.00086
+12674625,refresh and read,3,0.13685
+12674625,full count,3,2.0501
+12674625,"full count, one worker",3,2.01362
+12674625,read the notes,4,0.00087
+12674625,refresh and read,4,0.15401
+12674625,full count,4,1.96376
+12674625,"full count, one worker",4,1.99945
+12674625,read the notes,5,0.00106
+12674625,refresh and read,5,0.14458
+12674625,full count,5,1.94866
+12674625,"full count, one worker",5,1.95255
+12674625,read the notes,6,0.00114
+12674625,refresh and read,6,0.14839
+12674625,full count,6,1.98747
+12674625,"full count, one worker",6,1.94719
+12674625,read the notes,7,0.0009
+12674625,refresh and read,7,0.14269
+12674625,full count,7,2.11915
+12674625,"full count, one worker",7,2.07114
+12674625,read the notes,8,0.00096
+12674625,refresh and read,8,0.1435
+12674625,full count,8,1.97459
+12674625,"full count, one worker",8,1.9412
+12674625,read the notes,9,0.0009
+12674625,refresh and read,9,0.14225
+12674625,full count,9,2.12069
+12674625,"full count, one worker",9,1.94941
+50698500,read the notes,0,0.00081
+50698500,refresh and read,0,0.14369
+50698500,full count,0,7.04164
+50698500,"full count, one worker",0,6.71251
+50698500,read the notes,1,0.00093
+50698500,refresh and read,1,0.14358
+50698500,full count,1,6.65484
+50698500,"full count, one worker",1,6.70628
+50698500,read the notes,2,0.00098
+50698500,refresh and read,2,0.14739
+50698500,full count,2,6.82715
+50698500,"full count, one worker",2,6.77971
+50698500,read the notes,3,0.00089
+50698500,refresh and read,3,0.14765
+50698500,full count,3,6.76518
+50698500,"full count, one worker",3,6.7734
+50698500,read the notes,4,0.00092
+50698500,refresh and read,4,0.14307
+50698500,full count,4,6.91956
+50698500,"full count, one worker",4,6.72398
+50698500,read the notes,5,0.00091
+50698500,refresh and read,5,0.14384
+50698500,full count,5,6.66024
+50698500,"full count, one worker",5,6.54087
+50698500,read the notes,6,0.00094
+50698500,refresh and read,6,0.13777
+50698500,full count,6,6.58015
+50698500,"full count, one worker",6,6.75016
+50698500,read the notes,7,0.00088
+50698500,refresh and read,7,0.14581
+50698500,full count,7,6.66726
+50698500,"full count, one worker",7,6.60926
+50698500,read the notes,8,0.00083
+50698500,refresh and read,8,0.14028
+50698500,full count,8,6.4706
+50698500,"full count, one worker",8,6.43892
+50698500,read the notes,9,0.00087
+50698500,refresh and read,9,0.1381
+50698500,full count,9,6.36344
+50698500,"full count, one worker",9,6.54759
+12674625,beside yesterday,0,24.72691
+12674625,beside yesterday,1,24.55927
+12674625,beside yesterday,2,25.22829
+12674625,beside yesterday,3,24.81249
+12674625,beside yesterday,4,25.57313
+12674625,beside yesterday,5,26.41168
+12674625,beside yesterday,6,25.29632
+12674625,beside yesterday,7,26.70344
+12674625,beside yesterday,8,25.60209
+12674625,beside yesterday,9,28.1573

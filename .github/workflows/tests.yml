@@ -1,0 +1,18 @@
+name: tests
+on: [push, pull_request]
+jobs:
+  sql:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_PASSWORD: look
+          POSTGRES_DB: look
+        ports: ["5432:5432"]
+        options: --health-cmd pg_isready --health-interval 5s --health-retries 10
+    env:
+      PG: host=localhost dbname=look user=postgres password=look
+    steps:
+      - uses: actions/checkout@v4
+      - run: psql "$PG" -v ON_ERROR_STOP=1 -f look.sql -f damage.sql -f tests.sql

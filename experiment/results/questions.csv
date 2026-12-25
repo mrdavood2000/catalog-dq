@@ -1,0 +1,341 @@
+what,repeat,value
+"notes, two columns",0,0.1291
+"notes, all columns",0,0.1554
+"simple count, one process",0,1.0168
+"simple count, three processes",0,0.3808
+"notes, two columns",1,0.1286
+"notes, all columns",1,0.1578
+"simple count, one process",1,1.0087
+"simple count, three processes",1,0.3771
+"notes, two columns",2,0.1277
+"notes, all columns",2,0.1513
+"simple count, one process",2,0.9918
+"simple count, three processes",2,0.3585
+"notes, two columns",3,0.1236
+"notes, all columns",3,0.15
+"simple count, one process",3,0.9945
+"simple count, three processes",3,0.3623
+"notes, two columns",4,0.1215
+"notes, all columns",4,0.1497
+"simple count, one process",4,0.997
+"simple count, three processes",4,0.3646
+"notes, two columns",5,0.1241
+"notes, all columns",5,0.151
+"simple count, one process",5,1.0063
+"simple count, three processes",5,0.358
+"notes, two columns",6,0.1248
+"notes, all columns",6,0.1551
+"simple count, one process",6,1.0008
+"simple count, three processes",6,0.3601
+"notes, two columns",7,0.1237
+"notes, all columns",7,0.153
+"simple count, one process",7,0.9875
+"simple count, three processes",7,0.3595
+"notes, two columns",8,0.1232
+"notes, all columns",8,0.1498
+"simple count, one process",8,0.997
+"simple count, three processes",8,0.3629
+"notes, two columns",9,0.1237
+"notes, all columns",9,0.1527
+"simple count, one process",9,0.998
+"simple count, three processes",9,0.3779
+"notes, larger sample, seconds",0,1.0022
+"notes, larger sample, empty share",0,0.118156664
+"notes, larger sample, seconds",1,0.8588
+"notes, larger sample, empty share",1,0.11771333
+"notes, larger sample, seconds",2,0.8744
+"notes, larger sample, empty share",2,0.11725333
+"notes, larger sample, seconds",3,0.8422
+"notes, larger sample, empty share",3,0.117473334
+"notes, larger sample, seconds",4,0.8588
+"notes, larger sample, empty share",4,0.11789333
+"notes, larger sample, seconds",5,0.8733
+"notes, larger sample, empty share",5,0.11816667
+"notes, larger sample, seconds",6,0.8824
+"notes, larger sample, empty share",6,0.11789667
+"notes, larger sample, seconds",7,0.8897
+"notes, larger sample, empty share",7,0.11759
+"notes, larger sample, seconds",8,0.8841
+"notes, larger sample, empty share",8,0.118946664
+"notes, larger sample, seconds",9,0.8859
+"notes, larger sample, empty share",9,0.11794667
+"notes, larger sample, seconds",10,0.8717
+"notes, larger sample, empty share",10,0.117746666
+"notes, larger sample, seconds",11,0.8816
+"notes, larger sample, empty share",11,0.11709
+"notes, larger sample, seconds",12,0.8612
+"notes, larger sample, empty share",12,0.117813334
+"notes, larger sample, seconds",13,0.8886
+"notes, larger sample, empty share",13,0.11755333
+"notes, larger sample, seconds",14,0.9036
+"notes, larger sample, empty share",14,0.118433334
+"notes, larger sample, seconds",15,0.8886
+"notes, larger sample, empty share",15,0.11767
+"notes, larger sample, seconds",16,0.882
+"notes, larger sample, empty share",16,0.11795667
+"notes, larger sample, seconds",17,0.9021
+"notes, larger sample, empty share",17,0.11801
+"notes, larger sample, seconds",18,0.8766
+"notes, larger sample, empty share",18,0.11815
+"notes, larger sample, seconds",19,0.8723
+"notes, larger sample, empty share",19,0.11825
+"notes, larger sample, seconds",20,0.8669
+"notes, larger sample, empty share",20,0.11795333
+"notes, larger sample, seconds",21,0.8586
+"notes, larger sample, empty share",21,0.11789667
+"notes, larger sample, seconds",22,0.8477
+"notes, larger sample, empty share",22,0.11743333
+"notes, larger sample, seconds",23,0.8563
+"notes, larger sample, empty share",23,0.117513336
+"notes, larger sample, seconds",24,0.8523
+"notes, larger sample, empty share",24,0.11760333
+"notes, larger sample, seconds",25,0.835
+"notes, larger sample, empty share",25,0.11828
+"notes, larger sample, seconds",26,0.833
+"notes, larger sample, empty share",26,0.117573336
+"notes, larger sample, seconds",27,0.8446
+"notes, larger sample, empty share",27,0.11767333
+"notes, larger sample, seconds",28,0.8425
+"notes, larger sample, empty share",28,0.11732
+"notes, larger sample, seconds",29,0.8517
+"notes, larger sample, empty share",29,0.11848
+"notes, larger sample, seconds",30,0.8382
+"notes, larger sample, empty share",30,0.11739667
+"notes, larger sample, seconds",31,0.8532
+"notes, larger sample, empty share",31,0.11799333
+"notes, larger sample, seconds",32,0.8455
+"notes, larger sample, empty share",32,0.11754
+"notes, larger sample, seconds",33,0.8513
+"notes, larger sample, empty share",33,0.1175
+"notes, larger sample, seconds",34,0.8682
+"notes, larger sample, empty share",34,0.11858334
+"notes, larger sample, seconds",35,0.8397
+"notes, larger sample, empty share",35,0.11773667
+"notes, larger sample, seconds",36,0.8508
+"notes, larger sample, empty share",36,0.11735
+"notes, larger sample, seconds",37,0.8389
+"notes, larger sample, empty share",37,0.11777333
+"notes, larger sample, seconds",38,0.847
+"notes, larger sample, empty share",38,0.11682667
+"notes, larger sample, seconds",39,0.8645
+"notes, larger sample, empty share",39,0.11863
+"notes, larger sample, seconds",40,0.8475
+"notes, larger sample, empty share",40,0.117076665
+"notes, larger sample, seconds",41,0.8556
+"notes, larger sample, empty share",41,0.11866333
+"notes, larger sample, seconds",42,0.8324
+"notes, larger sample, empty share",42,0.11875667
+"notes, larger sample, seconds",43,0.8361
+"notes, larger sample, empty share",43,0.118096665
+"notes, larger sample, seconds",44,0.8472
+"notes, larger sample, empty share",44,0.11738333
+"notes, larger sample, seconds",45,0.8533
+"notes, larger sample, empty share",45,0.117513336
+"notes, larger sample, seconds",46,0.8554
+"notes, larger sample, empty share",46,0.11844333
+"notes, larger sample, seconds",47,0.8456
+"notes, larger sample, empty share",47,0.11817667
+"notes, larger sample, seconds",48,0.8363
+"notes, larger sample, empty share",48,0.11784
+"notes, larger sample, seconds",49,0.887
+"notes, larger sample, empty share",49,0.11717334
+"notes, larger sample, seconds",50,0.8585
+"notes, larger sample, empty share",50,0.119093336
+"notes, larger sample, seconds",51,0.8455
+"notes, larger sample, empty share",51,0.117863335
+"notes, larger sample, seconds",52,0.8273
+"notes, larger sample, empty share",52,0.11778333
+"notes, larger sample, seconds",53,0.8636
+"notes, larger sample, empty share",53,0.11829
+"notes, larger sample, seconds",54,0.8693
+"notes, larger sample, empty share",54,0.11733333
+"notes, larger sample, seconds",55,0.8505
+"notes, larger sample, empty share",55,0.11718
+"notes, larger sample, seconds",56,0.8522
+"notes, larger sample, empty share",56,0.11788333
+"notes, larger sample, seconds",57,0.8579
+"notes, larger sample, empty share",57,0.11782666
+"notes, larger sample, seconds",58,0.8367
+"notes, larger sample, empty share",58,0.11734334
+"notes, larger sample, seconds",59,0.8468
+"notes, larger sample, empty share",59,0.117256664
+"notes, larger sample, seconds",60,0.8317
+"notes, larger sample, empty share",60,0.11734
+"notes, larger sample, seconds",61,0.8279
+"notes, larger sample, empty share",61,0.118483335
+"notes, larger sample, seconds",62,0.8273
+"notes, larger sample, empty share",62,0.1174
+"notes, larger sample, seconds",63,0.8366
+"notes, larger sample, empty share",63,0.11800333
+"notes, larger sample, seconds",64,0.8252
+"notes, larger sample, empty share",64,0.11880333
+"notes, larger sample, seconds",65,0.8217
+"notes, larger sample, empty share",65,0.11773
+"notes, larger sample, seconds",66,0.835
+"notes, larger sample, empty share",66,0.118546665
+"notes, larger sample, seconds",67,0.8429
+"notes, larger sample, empty share",67,0.11822
+"notes, larger sample, seconds",68,0.8143
+"notes, larger sample, empty share",68,0.117643334
+"notes, larger sample, seconds",69,0.8471
+"notes, larger sample, empty share",69,0.11806
+"notes, larger sample, seconds",70,0.8438
+"notes, larger sample, empty share",70,0.11721667
+"notes, larger sample, seconds",71,0.8392
+"notes, larger sample, empty share",71,0.1178
+"notes, larger sample, seconds",72,0.8127
+"notes, larger sample, empty share",72,0.11801667
+"notes, larger sample, seconds",73,0.8708
+"notes, larger sample, empty share",73,0.11761667
+"notes, larger sample, seconds",74,0.8567
+"notes, larger sample, empty share",74,0.11862667
+"notes, larger sample, seconds",75,0.8515
+"notes, larger sample, empty share",75,0.11738
+"notes, larger sample, seconds",76,0.8589
+"notes, larger sample, empty share",76,0.11855666
+"notes, larger sample, seconds",77,0.862
+"notes, larger sample, empty share",77,0.11755
+"notes, larger sample, seconds",78,0.866
+"notes, larger sample, empty share",78,0.11733
+"notes, larger sample, seconds",79,0.8715
+"notes, larger sample, empty share",79,0.11686333
+"notes, larger sample, seconds",80,0.8443
+"notes, larger sample, empty share",80,0.11848
+"notes, larger sample, seconds",81,0.8627
+"notes, larger sample, empty share",81,0.117413335
+"notes, larger sample, seconds",82,0.8313
+"notes, larger sample, empty share",82,0.11700667
+"notes, larger sample, seconds",83,0.8336
+"notes, larger sample, empty share",83,0.11765
+"notes, larger sample, seconds",84,0.8129
+"notes, larger sample, empty share",84,0.118
+"notes, larger sample, seconds",85,0.8256
+"notes, larger sample, empty share",85,0.11726667
+"notes, larger sample, seconds",86,0.8266
+"notes, larger sample, empty share",86,0.11717667
+"notes, larger sample, seconds",87,0.8323
+"notes, larger sample, empty share",87,0.11671
+"notes, larger sample, seconds",88,0.8459
+"notes, larger sample, empty share",88,0.11773
+"notes, larger sample, seconds",89,0.8436
+"notes, larger sample, empty share",89,0.11825
+"notes, larger sample, seconds",90,0.8392
+"notes, larger sample, empty share",90,0.11791
+"notes, larger sample, seconds",91,0.8094
+"notes, larger sample, empty share",91,0.1187
+"notes, larger sample, seconds",92,0.816
+"notes, larger sample, empty share",92,0.11741
+"notes, larger sample, seconds",93,0.8368
+"notes, larger sample, empty share",93,0.117863335
+"notes, larger sample, seconds",94,0.8234
+"notes, larger sample, empty share",94,0.11862
+"notes, larger sample, seconds",95,0.8245
+"notes, larger sample, empty share",95,0.117743336
+"notes, larger sample, seconds",96,0.8426
+"notes, larger sample, empty share",96,0.117023334
+"notes, larger sample, seconds",97,0.8171
+"notes, larger sample, empty share",97,0.11754333
+"notes, larger sample, seconds",98,0.8248
+"notes, larger sample, empty share",98,0.119336665
+"notes, larger sample, seconds",99,0.8314
+"notes, larger sample, empty share",99,0.11700667
+"notes, larger sample, seconds",100,0.8244
+"notes, larger sample, empty share",100,0.117756665
+"notes, larger sample, seconds",101,0.8223
+"notes, larger sample, empty share",101,0.117926665
+"notes, larger sample, seconds",102,0.8241
+"notes, larger sample, empty share",102,0.118096665
+"notes, larger sample, seconds",103,0.8344
+"notes, larger sample, empty share",103,0.11655334
+"notes, larger sample, seconds",104,0.814
+"notes, larger sample, empty share",104,0.11772333
+"notes, larger sample, seconds",105,0.8415
+"notes, larger sample, empty share",105,0.11733667
+"notes, larger sample, seconds",106,0.8448
+"notes, larger sample, empty share",106,0.118533336
+"notes, larger sample, seconds",107,0.8466
+"notes, larger sample, empty share",107,0.11821
+"notes, larger sample, seconds",108,0.8655
+"notes, larger sample, empty share",108,0.11767333
+"notes, larger sample, seconds",109,0.8648
+"notes, larger sample, empty share",109,0.11732333
+"notes, larger sample, seconds",110,0.8694
+"notes, larger sample, empty share",110,0.11681667
+"notes, larger sample, seconds",111,0.8592
+"notes, larger sample, empty share",111,0.118543334
+"notes, larger sample, seconds",112,0.8643
+"notes, larger sample, empty share",112,0.11901333
+"notes, larger sample, seconds",113,0.8535
+"notes, larger sample, empty share",113,0.118886665
+"notes, larger sample, seconds",114,0.8596
+"notes, larger sample, empty share",114,0.11733333
+"notes, larger sample, seconds",115,0.8771
+"notes, larger sample, empty share",115,0.117643334
+"notes, larger sample, seconds",116,0.8705
+"notes, larger sample, empty share",116,0.11751
+"notes, larger sample, seconds",117,0.8478
+"notes, larger sample, empty share",117,0.11754333
+"notes, larger sample, seconds",118,0.8512
+"notes, larger sample, empty share",118,0.11799667
+"notes, larger sample, seconds",119,0.8396
+"notes, larger sample, empty share",119,0.117356665
+"notes, larger sample, seconds",120,0.8622
+"notes, larger sample, empty share",120,0.11738
+"notes, larger sample, seconds",121,0.8346
+"notes, larger sample, empty share",121,0.11771333
+"notes, larger sample, seconds",122,0.8531
+"notes, larger sample, empty share",122,0.1182
+"notes, larger sample, seconds",123,0.8604
+"notes, larger sample, empty share",123,0.11841
+"notes, larger sample, seconds",124,0.8685
+"notes, larger sample, empty share",124,0.11833333
+"notes, larger sample, seconds",125,0.8506
+"notes, larger sample, empty share",125,0.11747
+"notes, larger sample, seconds",126,0.8203
+"notes, larger sample, empty share",126,0.11928333
+"notes, larger sample, seconds",127,0.827
+"notes, larger sample, empty share",127,0.117866665
+"notes, larger sample, seconds",128,0.8811
+"notes, larger sample, empty share",128,0.11887
+"notes, larger sample, seconds",129,0.8498
+"notes, larger sample, empty share",129,0.11765
+"notes, larger sample, seconds",130,0.8392
+"notes, larger sample, empty share",130,0.11845667
+"notes, larger sample, seconds",131,0.8401
+"notes, larger sample, empty share",131,0.11748666
+"notes, larger sample, seconds",132,0.8138
+"notes, larger sample, empty share",132,0.11800667
+"notes, larger sample, seconds",133,0.8463
+"notes, larger sample, empty share",133,0.11788
+"notes, larger sample, seconds",134,0.8444
+"notes, larger sample, empty share",134,0.118143335
+"notes, larger sample, seconds",135,0.8537
+"notes, larger sample, empty share",135,0.1176
+"notes, larger sample, seconds",136,0.8818
+"notes, larger sample, empty share",136,0.118
+"notes, larger sample, seconds",137,0.8529
+"notes, larger sample, empty share",137,0.11807
+"notes, larger sample, seconds",138,0.8563
+"notes, larger sample, empty share",138,0.118206665
+"notes, larger sample, seconds",139,0.8716
+"notes, larger sample, empty share",139,0.11782666
+"notes, larger sample, seconds",140,0.8536
+"notes, larger sample, empty share",140,0.11727667
+"notes, larger sample, seconds",141,0.8457
+"notes, larger sample, empty share",141,0.11742
+"notes, larger sample, seconds",142,0.8459
+"notes, larger sample, empty share",142,0.118196666
+"notes, larger sample, seconds",143,0.8357
+"notes, larger sample, empty share",143,0.117243335
+"notes, larger sample, seconds",144,0.8391
+"notes, larger sample, empty share",144,0.11711667
+"notes, larger sample, seconds",145,0.8456
+"notes, larger sample, empty share",145,0.11700667
+"notes, larger sample, seconds",146,0.8553
+"notes, larger sample, empty share",146,0.117683336
+"notes, larger sample, seconds",147,0.8875
+"notes, larger sample, empty share",147,0.11845667
+"notes, larger sample, seconds",148,0.8647
+"notes, larger sample, empty share",148,0.11752
+"notes, larger sample, seconds",149,0.862
+"notes, larger sample, empty share",149,0.11775
